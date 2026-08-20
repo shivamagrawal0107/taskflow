@@ -1,0 +1,17 @@
+{
+  "name": "taskflow-monorepo",
+  "version": "1.0.0",
+  "description": "TaskFlow microservices backend system",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm install --prefix services/user-service && npm install --prefix services/task-service && npm install --prefix services/notification-service",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "start:user": "npm run start:dev --prefix services/user-service",
+    "start:task": "npm run start:dev --prefix services/task-service",
+    "start:notification": "npm run start:dev --prefix services/notification-service"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
